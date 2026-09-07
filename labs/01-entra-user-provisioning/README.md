@@ -1,5 +1,5 @@
-Markdown
-# Create a New User provisioning Lab
+# Create a New User in Microsoft Entra ID
+
 > **Identity administration lab:** Provision a cloud-only member account, configure its directory attributes, review access assignments, and apply identity lifecycle and least-privilege principles.
 
 | Lab detail | Value |
